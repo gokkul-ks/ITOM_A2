@@ -199,7 +199,7 @@ if ($pdo !== null) {
                         <ul>
                             <?php foreach ($flash_errors as $err): ?>
                                 <li><?= e($err) ?></li>
-                            <?endforeach; ?>
+                            <?php endforeach; ?>
                         </ul>
                     </div>
                 </div>
