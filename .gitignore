@@ -1,0 +1,145 @@
+# =====================================================================
+# ITOM_A2 - Campus Feedback System (.gitignore)
+# Comprehensive Git ignore rules for LAMP Stack Web Application
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# Environment & Sensitive Files (Keep .env.example)
+# ---------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.local.php
+config.local.php
+
+# ---------------------------------------------------------------------
+# Operating System Specific Files
+# ---------------------------------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msu
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ---------------------------------------------------------------------
+# IDEs, Editors & Workspace Settings
+# ---------------------------------------------------------------------
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains / IntelliJ IDEA / PhpStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Antigravity & Agent Scratch/Logs
+.gemini/
+.antigravity/
+
+# Sublime Text, Vim, Emacs
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# ---------------------------------------------------------------------
+# Temporary Files, Logs & Server Runtime
+# ---------------------------------------------------------------------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+
+# PHP server runtime, error logs, and session files
+php_errors.log
+access.log
+error.log
+apache_error.log
+apache_access.log
+.phpunit.result.cache
+
+# ---------------------------------------------------------------------
+# Database Dumps & Local Data Files
+# ---------------------------------------------------------------------
+*.sql.gz
+*.sql.tar.gz
+*.dump
+*.dump.gz
+*.sqlite
+*.sqlite3
+*.db
+*.mysql
+
+# Explicitly ensure required schema is NOT ignored
+!schema.sql
+!lamp-web/schema.sql
+
+# ---------------------------------------------------------------------
+# Dependencies & Package Managers (None used, but ignored as safeguard)
+# ---------------------------------------------------------------------
+vendor/
+node_modules/
+bower_components/
+
+# ---------------------------------------------------------------------
+# Build Outputs & Compiled Binaries
+# ---------------------------------------------------------------------
+dist/
+build/
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+
+# ---------------------------------------------------------------------
+# Uploads & Runtime Generated Files
+# ---------------------------------------------------------------------
+uploads/
+storage/
+temp/
+cache/
+
+# ---------------------------------------------------------------------
+# Explicitly Tracked Source & Documentation Files
+# ---------------------------------------------------------------------
+!README.md
+!.gitignore
+!.env.example
+!*.php
+!*.css
+!*.html
+!*.js
+!*.sql
